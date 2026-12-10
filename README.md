@@ -26,7 +26,7 @@ The letter:
 >
 > Decide the exit before the excitement decides it for you. Write it down while your hands are still cool, and keep the promise when they shake. You already paid for this note. Do not pay for it twice.
 >
-> — Me
+> -- Me
 
 ---
 
